@@ -1,5 +1,20 @@
 [
   {
+    "id": "16529a5550ef",
+    "title": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern",
+    "url": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/",
+    "source": "Search Engine Journal",
+    "publishedAt": "2026-12-05T13:00:00.000Z",
+    "collectedAt": "2026-12-06",
+    "topic": "AI Search",
+    "eventType": "業界觀察",
+    "summaryZh": "根據 Search Engine Journal 的報導，Search Console 顯示了 AI 點擊數據，相關文件說明了 AI 搜尋如何挑選頁面，同時涵蓋了 410 狀態碼備註、我的最愛（Favorites）以及 Discover 的發展藍圖等內容。",
+    "confidence": "待驗證",
+    "impact": "高",
+    "action": "建議關注 Search Console 中關於 AI 點擊數據的最新功能與指標；檢視網站頁面在 AI 搜尋中的挑選機制與文件說明；持續追蹤 Google Discover 的發展藍圖與相關技術變更。",
+    "status": "待閱讀"
+  },
+  {
     "id": "9d2088865661",
     "title": "Expanding AI access for California’s public servants",
     "url": "https://openai.com/index/expanding-ai-access-california-government",
@@ -42,6 +57,36 @@
     "confidence": "高",
     "impact": "中",
     "action": "關注 Dots 功能在日常任務與跨應用程式運作上的發展，評估其對未來 AI 搜尋與數位工具使用習慣可能帶來的影響。",
+    "status": "待閱讀"
+  },
+  {
+    "id": "7ef9041b56ff",
+    "title": "How to be heard within the AI search conversation",
+    "url": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation",
+    "source": "Google Search Central Official",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "collectedAt": "2026-12-06",
+    "topic": "AI Search",
+    "eventType": "官方公告",
+    "summaryZh": "隨著搜尋方式的轉變，網站擁有者、企業與創作者紛紛關注如何在 Google 搜尋及其 AI 功能中取得成功。Google 表示，其生成式 AI 搜尋功能（如 AI Overviews 與 AI Mode）是建立在核心搜尋排名與品質系統之上，因此多年來提供的 SEO 指導方針依然有效。",
+    "confidence": "高",
+    "impact": "高",
+    "action": "1. 繼續遵循 Google 長期以來提供的 SEO 核心排名與品質指導方針。\n2. 持續關注 AI Overviews 與 AI Mode 等生成式 AI 搜尋功能的發展。",
+    "status": "待閱讀"
+  },
+  {
+    "id": "65132cbee14b",
+    "title": "Deeper insights into your Search generative AI and property group performance in Search Console",
+    "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+    "source": "Google Search Central Official",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "collectedAt": "2026-12-06",
+    "topic": "AI Search",
+    "eventType": "官方公告",
+    "summaryZh": "隨著 Google 搜尋引入 AI 功能，使用者提出了更細緻與具體的問題，並尋找各種媒體格式與受信賴來源的內容。為了協助發布商、品牌和創作者被發現，Google 正在 Search Console 中建立新的報告工具，提供更清晰的能見度，讓內容創作者了解人們如何在 Google 搜尋上找到他們的內容。",
+    "confidence": "高",
+    "impact": "高",
+    "action": "1. 持續關注 Search Console 中新推出的報告工具與數據指標。\n2. 優化內容以適應 AI 搜尋帶來的更細緻與具體的使用者查詢需求。\n3. 提供多媒體格式內容並建立內容的權威性與可信度。",
     "status": "待閱讀"
   }
 ]
