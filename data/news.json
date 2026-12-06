@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "id": "9d2088865661",
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "source": "OpenAI Official News",
+    "publishedAt": "2026-12-04T16:00:00.000Z",
+    "collectedAt": "2026-12-06",
+    "topic": "產業趨勢",
+    "eventType": "官方公告",
+    "summaryZh": "合格的加州州政府與地方機構可以獲得 ChatGPT Enterprise 服務，享有免每位使用者月費以及使用費五折的優惠，並可透過管道申請報價。",
+    "confidence": "高",
+    "impact": "中",
+    "action": "建議關注政府部門導入生成式 AI 企業版的採購模式與政策，並評估對公部門數位工具應用與資訊服務市場的潛在影響。",
+    "status": "待閱讀"
+  },
+  {
+    "id": "a7ba952ed867",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "source": "OpenAI Official News",
+    "publishedAt": "2026-12-02T01:05:00.000Z",
+    "collectedAt": "2026-12-06",
+    "topic": "產業趨勢",
+    "eventType": "官方公告",
+    "summaryZh": "OpenAI 與 Salesforce 擴大合作夥伴關係，透過更新的外掛程式，將銷售、行銷及營收營運工作流程導入 ChatGPT 與 dots 中。",
+    "confidence": "高",
+    "impact": "中",
+    "action": "建議持續關注 OpenAI 與 Salesforce 合作後所推出的外掛程式功能更新，並評估其對企業工作流程與 AI 搜尋應用的潛在影響。",
+    "status": "待閱讀"
+  },
+  {
+    "id": "472e764eb88a",
+    "title": "Bringing dots to more people in ChatGPT",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "source": "OpenAI Official News",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "collectedAt": "2026-12-06",
+    "topic": "AI Search",
+    "eventType": "官方公告",
+    "summaryZh": "ChatGPT Plus 用戶全球範圍現在可以使用 Dots 功能。這是一個主動式助理，能處理日常任務、跨應用程式運作，並在工作與家庭中提供協助。",
+    "confidence": "高",
+    "impact": "中",
+    "action": "關注 Dots 功能在日常任務與跨應用程式運作上的發展，評估其對未來 AI 搜尋與數位工具使用習慣可能帶來的影響。",
+    "status": "待閱讀"
+  }
+]
