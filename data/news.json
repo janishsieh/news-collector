@@ -1,5 +1,20 @@
 [
   {
+    "id": "5b2acbdcd539",
+    "title": "Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month via @sejournal, @brookeosmundson",
+    "url": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/",
+    "source": "Search Engine Journal",
+    "publishedAt": "2026-12-06T21:33:11.000Z",
+    "collectedAt": "2026-12-07",
+    "topic": "Google Search",
+    "eventType": "官方公告",
+    "summaryZh": "Google 的 Ginny Marvin 解釋了低流量的 Google Ads 帳戶如何透過智慧出價朝著合格潛在客戶出價，並將已成交的交易作為輔助轉換使用。",
+    "confidence": "高",
+    "impact": "中",
+    "action": "低流量的 Google Ads 帳戶管理者可評估採用已成交交易作為智慧出價的輔助轉換，以優化潛在客戶開發策略。",
+    "status": "待閱讀"
+  },
+  {
     "id": "16529a5550ef",
     "title": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern",
     "url": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/",
@@ -12,6 +27,36 @@
     "confidence": "待驗證",
     "impact": "高",
     "action": "建議關注 Search Console 中關於 AI 點擊數據的最新功能與指標；檢視網站頁面在 AI 搜尋中的挑選機制與文件說明；持續追蹤 Google Discover 的發展藍圖與相關技術變更。",
+    "status": "待閱讀"
+  },
+  {
+    "id": "f2a614f396c5",
+    "title": "Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc",
+    "url": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
+    "source": "Search Engine Journal",
+    "publishedAt": "2026-12-04T20:00:06.000Z",
+    "collectedAt": "2026-12-07",
+    "topic": "AI Search",
+    "eventType": "業界觀察",
+    "summaryZh": "Search Engine Journal 指出，AI 搜尋讓查詢意圖與行銷漏斗階段之間的關聯更加模糊，因此內容規劃應回歸買家實際需要解答的問題，而非依賴傳統的查詢意圖來判斷漏斗階段。",
+    "confidence": "中",
+    "impact": "高",
+    "action": "1. 重新檢視現有的內容策略，減少過度依賴查詢意圖來劃分漏斗階段的做法。\n2. 深入分析買家在搜尋過程中實際提出的各種問題，並針對這些問題來規劃內容。",
+    "status": "待閱讀"
+  },
+  {
+    "id": "b60e4e419183",
+    "title": "Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes",
+    "url": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
+    "source": "Search Engine Journal",
+    "publishedAt": "2026-12-04T18:00:00.000Z",
+    "collectedAt": "2026-12-07",
+    "topic": "AI Search",
+    "eventType": "業界觀察",
+    "summaryZh": "Marie Haynes 檢視了自己的 Google Search Console 數據，探討哪些頁面獲得來自 AI Overviews 與 AI Mode 的點擊，並分析如何利用這些資訊。",
+    "confidence": "待驗證",
+    "impact": "高",
+    "action": "建議檢查自身的 Google Search Console 數據，觀察是否有來自 AI Overviews 或 AI Mode 的流量與點擊記錄，並評估相關頁面的表現。",
     "status": "待閱讀"
   },
   {
