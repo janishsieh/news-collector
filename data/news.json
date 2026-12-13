@@ -1,5 +1,20 @@
 [
   {
+    "id": "8d0d41df68bc",
+    "title": "Google’s Year In Search, A Fast Spam Update & AI Slop Signals – SEO Pulse via @sejournal, @MattGSouthern",
+    "url": "https://www.searchenginejournal.com/seo-pulse-googles-year-in-search-a-fast-spam-update-ai-slop-signals/601109/",
+    "source": "Search Engine Journal",
+    "publishedAt": "2026-12-12T13:00:00.000Z",
+    "collectedAt": "2026-12-13",
+    "topic": "SEO",
+    "eventType": "業界觀察",
+    "summaryZh": "根據 Search Engine Journal 的報導，近期重點包含一項快速完成的垃圾訊息更新、年底數據顯示查詢字串變長，以及新的簡報涵蓋了 Google Discover 的 AI 垃圾內容訊號。",
+    "confidence": "高",
+    "impact": "中",
+    "action": "1. 關注垃圾訊息更新對網站排名的影響。2. 留意長尾關鍵字與較長查詢字串的趨勢。3. 觀察 Google Discover 關於 AI 內容訊號的相關變化。",
+    "status": "待閱讀"
+  },
+  {
     "id": "8cde32376aac",
     "title": "Google Expands UCP Checkout To YouTube Ads And More Platforms via @sejournal, @brookeosmundson",
     "url": "https://www.searchenginejournal.com/google-expands-ucp-checkout-youtube-ads-ecommerce-platforms/601252/",
@@ -42,6 +57,36 @@
     "confidence": "中",
     "impact": "中",
     "action": "1. 檢視 YouTube 的文化與趨勢報告內容。\n2. 評估 PPC 團隊如何將報告中的趨勢數據應用於關鍵字研究與付費搜尋策略中。",
+    "status": "待閱讀"
+  },
+  {
+    "id": "836aad0f06af",
+    "title": "45% Of Sites That Lost Search Visits Still Grew Total Traffic via @sejournal, @MattGSouthern",
+    "url": "https://www.searchenginejournal.com/45-of-sites-that-lost-search-visits-still-grew-total-traffic/601101/",
+    "source": "Search Engine Journal",
+    "publishedAt": "2026-12-11T15:00:00.000Z",
+    "collectedAt": "2026-12-13",
+    "topic": "SEO",
+    "eventType": "業界觀察",
+    "summaryZh": "根據一項為期兩年的網站對比分析顯示，自然搜尋造訪量出現下降，人工智慧（AI）推薦流量佔比極低，但同時有45%失去搜尋造訪量的網站卻實現了總流量的成長。",
+    "confidence": "待驗證",
+    "impact": "中",
+    "action": "1. 評估網站流量來源的多元性，減少過度依賴單一自然搜尋流量的風險。\n2. 持續追蹤並分析該研究報告的完整數據與方法論，以了解流量增長的具體渠道與原因。",
+    "status": "待閱讀"
+  },
+  {
+    "id": "031f4a5f8392",
+    "title": "Google Business Profile Vs. ChatGPT Business Hub – Ratings, Access & Reporting Compared via @sejournal, @lorenbaker",
+    "url": "https://www.searchenginejournal.com/google-business-profile-vs-chatgpt-business-hub-what-changes/597852/",
+    "source": "Search Engine Journal",
+    "publishedAt": "2026-12-11T13:00:51.000Z",
+    "collectedAt": "2026-12-13",
+    "topic": "AI Search",
+    "eventType": "業界觀察",
+    "summaryZh": "Search Engine Journal 發表了一篇關於 Google Business Profile 與 ChatGPT Business Hub 的比較文章，探討企業如何在 ChatGPT 認領商家檔案，以及行銷團隊如何借鏡 Google 的作法並將兩者的數據並排報告。",
+    "confidence": "高",
+    "impact": "中",
+    "action": "1. 關注 ChatGPT Business Hub 的後續功能發展與企業認領機制。\n2. 評估未來在 AI 搜尋與地圖服務中整合跨平台數據報告的可能性。",
     "status": "待閱讀"
   },
   {
