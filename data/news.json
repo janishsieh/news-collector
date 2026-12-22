@@ -1,5 +1,20 @@
 [
   {
+    "id": "cb6be504bc70",
+    "title": "Traffic Drop Or Market Dip? Google Analytics’ AI Adds Trends Data via @sejournal, @MattGSouthern",
+    "url": "https://www.searchenginejournal.com/traffic-drop-or-market-dip-google-analytics-ai-adds-trends-data/602564/",
+    "source": "Search Engine Journal",
+    "publishedAt": "2026-12-21T23:26:35.000Z",
+    "collectedAt": "2026-12-22",
+    "topic": "AI Search",
+    "eventType": "業界觀察",
+    "summaryZh": "Google Analytics 的 AI 助理現在開始整合 Google Trends 資料，讓使用者可以詢問自然流量的下降是否與該類別整體搜尋興趣的降低有關。",
+    "confidence": "中",
+    "impact": "高",
+    "action": "建議行銷人員未來在分析 Google Analytics 流量變化時，可利用 AI 助理結合 Google Trends 數據，以釐清流量下滑是自身網站問題還是整體市場搜尋需求減少所致。",
+    "status": "待閱讀"
+  },
+  {
     "id": "d7e1ba763c15",
     "title": "How we built Intelligent UI in ChatGPT",
     "url": "https://openai.com/index/how-we-built-intelligent-ui",
@@ -27,6 +42,36 @@
     "confidence": "高",
     "impact": "高",
     "action": "建議關注 GPT-Live-1.2 的全雙工視訊與即時互動功能在 ChatGPT 及 API 的應用，評估其對未來搜尋與多媒體內容互動模式的影響。",
+    "status": "待閱讀"
+  },
+  {
+    "id": "73dd2a7b8870",
+    "title": "Market beyond your means",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "source": "OpenAI Official News",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "collectedAt": "2026-12-22",
+    "topic": "AI Search",
+    "eventType": "官方公告",
+    "summaryZh": "報導指出，可透過ChatGPT進行行銷應用，使用全新的行銷外掛程式將客戶研究轉化為行銷活動簡報、符合品牌形象的電子郵件、廣告以及影片。",
+    "confidence": "中",
+    "impact": "中",
+    "action": "建議關注並評估該行銷外掛程式在日常客戶研究與內容生成工作流程中的適用性。",
+    "status": "待閱讀"
+  },
+  {
+    "id": "d89c0cd582d7",
+    "title": "From better models to faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "source": "OpenAI Official News",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "collectedAt": "2026-12-22",
+    "topic": "AI Search",
+    "eventType": "業界觀察",
+    "summaryZh": "根據報導，OpenAI 模型在 Etched 晶片上實現了更快的推理速度。他們在 28 小時內建立並優化了 Kimi-K3 核心，達到了其估計效能上限的 97%。",
+    "confidence": "待驗證",
+    "impact": "低",
+    "action": "目前資訊有限，建議持續關注 Etched 晶片技術發展及其對 AI 推理效能的實際應用影響，暫時無需調整現有的 SEO 或 AI Search 策略。",
     "status": "待閱讀"
   },
   {
