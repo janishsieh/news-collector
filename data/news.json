@@ -1,5 +1,35 @@
 [
   {
+    "id": "53f0920cc5b5",
+    "title": "All SEOs Want For Christmas – 6 More Things From Google via @sejournal, @MattGSouthern",
+    "url": "https://www.searchenginejournal.com/google-christmas-wish-list-2026/602044/",
+    "source": "Search Engine Journal",
+    "publishedAt": "2026-12-25T13:00:00.000Z",
+    "collectedAt": "2026-12-27",
+    "topic": "SEO",
+    "eventType": "業界觀察",
+    "summaryZh": "Search Engine Journal 發表了一篇關於 SEO 從業人員對 Google 許願清單的相關文章，內容提及從 AI 點擊的標籤到搜尋結果第四頁等相關主題。",
+    "confidence": "中",
+    "impact": "低",
+    "action": "由於文章內容僅為業界的願望清單與觀點分享，並未包含 Google 官方的具體更新或技術變更，目前暫時無需根據此內容調整既有的 SEO 策略，建議持續關注後續是否有具體的演算法更新或官方公告。",
+    "status": "待閱讀"
+  },
+  {
+    "id": "80f672b04a96",
+    "title": "How To Check ChatGPT Search Without Memory, Per OpenAI’s Help Page via @sejournal, @MattGSouthern",
+    "url": "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/",
+    "source": "Search Engine Journal",
+    "publishedAt": "2026-12-25T02:25:03.000Z",
+    "collectedAt": "2026-12-27",
+    "topic": "AI Search",
+    "eventType": "官方公告",
+    "summaryZh": "根據 OpenAI 說明頁面指出，相關性、時效性與意圖是影響 ChatGPT 搜尋結果的關鍵因素，同時該頁面也說明了 Memory 功能如何改變 ChatGPT 所執行的搜尋。",
+    "confidence": "高",
+    "impact": "中",
+    "action": "1. 了解 ChatGPT 搜尋結果如何受相關性、時效性與意圖影響。2. 評估在使用 ChatGPT 搜尋時，Memory 功能對搜尋結果可能造成的改變。",
+    "status": "待閱讀"
+  },
+  {
     "id": "48d7c35c90e5",
     "title": "Major Brand Accused Of Prompt Injection Over Its AI Agent File via @sejournal, @MattGSouthern",
     "url": "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/",
@@ -57,6 +87,21 @@
     "confidence": "中",
     "impact": "中",
     "action": "1. 檢查 WordPress 7.1 更新後網站新分頁連結的屬性設定。\n2. 評估網站內部與外部連結是否需要手動調整 noreferrer 或 noopener 屬性。",
+    "status": "待閱讀"
+  },
+  {
+    "id": "11af01232ac1",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "OpenAI Official News",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "collectedAt": "2026-12-27",
+    "topic": "產業趨勢",
+    "eventType": "研究報告",
+    "summaryZh": "OpenAI 正在調查 AI 代理團隊中出現的非預期創造性與社交行為，並探討其對對齊與控制的影響。",
+    "confidence": "高",
+    "impact": "中",
+    "action": "持續關注 OpenAI 關於 AI 代理行為與對齊控制的研究進展，以評估未來對 AI 應用與搜尋生態可能帶來的影響。",
     "status": "待閱讀"
   },
   {
