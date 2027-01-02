@@ -1,5 +1,20 @@
 [
   {
+    "id": "208236afc278",
+    "title": "5 SEO Highlights & 5 Lowlights To Remember From 2026 via @sejournal, @MattGSouthern",
+    "url": "https://www.searchenginejournal.com/seo-highlights-and-lowlights-2026/602276/",
+    "source": "Search Engine Journal",
+    "publishedAt": "2027-01-01T13:00:24.000Z",
+    "collectedAt": "2027-01-02",
+    "topic": "SEO",
+    "eventType": "業界觀察",
+    "summaryZh": "Search Engine Journal 發布了關於 2026 年 SEO 領域的五大亮點與五大缺點回顧，內容包含使用說明書的 AI 引用以及排名追蹤器中的牛排館等主題。",
+    "confidence": "中",
+    "impact": "中",
+    "action": "建議關注 Search Engine Journal 的完整文章，了解 2026 年 SEO 的具體亮點與缺點分析，並評估對自身網站優化策略的參考價值。",
+    "status": "待閱讀"
+  },
+  {
     "id": "0a7c410b689f",
     "title": "Top Google Ads Updates Of 2026 You Need To Revisit For 2027 via @sejournal, @brookeosmundson",
     "url": "https://www.searchenginejournal.com/top-google-ads-updates-of-2026-you-need-to-revisit-for-2027/602039/",
@@ -90,6 +105,21 @@
     "status": "待閱讀"
   },
   {
+    "id": "992e21dc9823",
+    "title": "Top 10 Digital Marketing Trends For 2027: 8 Forecasts Tested Against The Evidence via @sejournal, @gregjarboe",
+    "url": "https://www.searchenginejournal.com/the-top-10-digital-marketing-trends-for-2027/601647/",
+    "source": "Search Engine Journal",
+    "publishedAt": "2026-12-30T13:00:13.000Z",
+    "collectedAt": "2027-01-02",
+    "topic": "產業趨勢",
+    "eventType": "業界觀察",
+    "summaryZh": "Search Engine Journal 發表了一篇關於 2027 年前十大數位行銷趨勢的文章，內容包含對八項 2027 年預測的證據檢驗，並探討去年預測的實際驗證情況，以及指出值得投入資金的十大數位行銷趨勢。",
+    "confidence": "高",
+    "impact": "中",
+    "action": "建議持續關注 Search Engine Journal 的後續詳細報導，以了解具體的趨勢內容與證據檢驗細節。",
+    "status": "待閱讀"
+  },
+  {
     "id": "89ad6d816cad",
     "title": "Google Confirms Gemini Code Theft And Anti-Distillation Sampling via @sejournal, @martinibuster",
     "url": "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/",
@@ -132,6 +162,21 @@
     "confidence": "待驗證",
     "impact": "中",
     "action": "建議企業檢視現有的多渠道歸因模型，並考慮加強追蹤AI搜尋流量與線下或電話轉換之間的關聯。",
+    "status": "待閱讀"
+  },
+  {
+    "id": "ebc2396133d3",
+    "title": "WordPress Ecosystem In 2027 Will Be Shaped By These AI Trends via @sejournal, @martinibuster",
+    "url": "https://www.searchenginejournal.com/wordpress-ecosystem-in-2027-will-be-shaped-by-these-5-trends/603146/",
+    "source": "Search Engine Journal",
+    "publishedAt": "2026-12-29T11:30:16.000Z",
+    "collectedAt": "2027-01-02",
+    "topic": "產業趨勢",
+    "eventType": "業界觀察",
+    "summaryZh": "根據報導，2027年的 WordPress 生態系將面臨五大趨勢，包含市佔率下降、外掛銷量縮減以及 AI 生成網站等現象。",
+    "confidence": "待驗證",
+    "impact": "中",
+    "action": "持續關注 WordPress 生態系與 AI 生成網站技術的發展，並評估未來可能對網站建置與 SEO 策略帶來的影響。",
     "status": "待閱讀"
   },
   {
